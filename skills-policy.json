@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "description": "Optional list of host-specific skills excluded when symlinking skills into ~/.gemini/config/skills/.",
+  "exclude_skills": [
+    "refresh-mempalace",
+    "remove-mempalace",
+    "restart-self",
+    "rotate-homelab-mcp-token",
+    "setup-homelab-mcp",
+    "setup-mempalace",
+    "setup-nats-plugin",
+    "update-self-skills",
+    "verify-homelab-mcp",
+    "verify-mempalace"
+  ]
+}

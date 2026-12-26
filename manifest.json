@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "repo_base_url": "https://github.com/Purple-Girafa",
+  "plugins": [
+    {
+      "name": "homelab",
+      "repo": "https://github.com/Purple-Girafa/antigravity-tools.git",
+      "ref": "main",
+      "plugin_subdir": "plugin/homelab",
+      "profiles": ["agent", "full"],
+      "status": "active",
+      "description": "Standalone OIDC renewing MCP bridges, MemPalace launcher, shared NATS client, and memory sync hooks."
+    },
+    {
+      "name": "homelab-oauth",
+      "repo": "https://github.com/Purple-Girafa/antigravity-tools.git",
+      "ref": "main",
+      "plugin_subdir": "plugin/homelab-oauth",
+      "profiles": ["personal"],
+      "status": "active",
+      "description": "Zero-bridge native OAuth 2.0 PKCE (S256) plugin connecting directly to Streamable HTTP MCP endpoints over HTTPS."
+    },
+    {
+      "name": "nats",
+      "repo": "https://github.com/Purple-Girafa/antigravity-messaging.git",
+      "ref": "main",
+      "plugin_subdir": "plugin/nats",
+      "profiles": ["full"],
+      "status": "active",
+      "description": "Standalone WSS NATS client with OIDC auth, native xkv1 E2E DMs + signed key directory, App Sidecar wakeup, draft-safe CLI/Herdr wakeup, and shared-hub coexistence."
+    }
+  ]
+}
